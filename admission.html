@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admission formt</title>
+</head>
+
+<body>
+    <h2>admissiom form</h2>
+    <form action="">
+        <fieldset>
+            <legend>personal information</legend>
+
+            <label for="Registration numbee">Registration number:</label>
+            <input type="number" name="Registration numbe" required id="Registration numbe"
+                placeholder="Enter a Registration numbe">
+            &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;
+
+            <label for="Student name">Student name:</label>
+            <input type="text" name="Student name" required id="Student name" placeholder="Enter a name">
+            <br><br>
+
+
+
+            <label for="Father name">Father name:</label>
+            <input type="text" name="Father name" required id="Father name" placeholder="Enter a name">
+            &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;
+
+            <label for="email">Email:</label>
+            <input type="email" name="email" id="email" placeholder="enter mail">
+            <br><br>
+
+            <label for="mother name">mother name:</label>
+            <input type="text" name="mother name" required id="mother name" placeholder="Enter a name">
+            &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+
+            <label dob="number">DOB</label>
+            <input type="date" name="dob" id="dob" placeholder="Enter DOB">
+            <br><br>
+
+
+            <label for="Aadhar number">Aadhar number</label>
+            <input type="number" name="Aadhar number" id="Aadhar number" maxlength="12" minlength="12">
+            &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp;&nbsp;
+
+            <label for="phone">Phone</label>
+            <input type="tel" name="phone" id="phone" maxlength="10" minlength="10">
+            <br><br>
+
+            <label for="gender"> Select Gender</label>
+            <input type="radio" name="gender" id="gender" value="male">male
+            <input type="radio" name="gender" id="gender" value="female">female
+            <input type="radio" name="gender" id="gender" value="other">other
+            <br><br>
+
+            <form action="">
+                <fieldset>
+
+
+                    <legend>Education Qualification</legend>
+                    <table border="1" cellpadding="5" cellspacing="0">
+                        <tr>
+                            <th></th>
+                            <th>Select Board</th>
+                            <th>Total Number</th>
+                            <th>Obtain Number</th>
+                            <th>Percentage</th>
+                        </tr>
+                        <tr>
+                            <td>High School:</td>
+                            <td>
+                                <select name="high_school_board">
+                                    <option value="">Select Board</option>
+                                </select>
+                            </td>
+                            <td><input type="text" name="high_school_total"></td>
+                            <td><input type="text" name="high_school_obtain"></td>
+                            <td><input type="text" name="high_school_percentage"></td>
+                        </tr>
+                        <tr>
+                            <td>Intermediate:</td>
+                            <td>
+                                <select name="intermediate_board">
+                                    <option value="">Select Board</option>
+                                </select>
+                            </td>
+                            <td><input type="text" name="intermediate_total"></td>
+                            <td><input type="text" name="intermediate_obtain"></td>
+                            <td><input type="text" name="intermediate_percentage"></td>
+                        </tr>
+                        <tr>
+                            <td>Graduate:</td>
+                            <td><input type="text" name="graduate_board" placeholder="Input text"></td>
+                            <td><input type="text" name="graduate_total"></td>
+                            <td><input type="text" name="graduate_obtain"></td>
+                            <td><input type="text" name="graduate_percentage"></td>
+                        </tr>
+                    </table>
+                    <br><br>
+
+                    <form action="">
+                        <fieldset>
+                            <legend>Course applied</legend>
+                            <label for="">Select applied course type </label>
+                            <select name="" id="">
+                                <option value="">--select course--</option>
+                                <option vale="BCA">BCA</option>
+                                <option vale="MCA">MCA</option>
+                                <option vale="BBA">BBA</option>
+                                <option vale="LLB">LLB</option>
+                                <br><br>
+
+                                <label for="">CHOOSE POSTGRADUATE SUBJECT HERE</label>
+                                <input type="checkbox" name="" id="" value="MCA"> MCA
+                                <input type="checkbox" name="" id="" value="M.com">M.com
+                                <input type="checkbox" name="" id="" value="Msc" checked> Msc
+                                <br><br>
+
+                                <label for="">choose undergraduate subject here</label>
+                                <input type="checkbox" name="" id="" value="BCA"> BCA
+                                <input type="checkbox" name="" id="" value="B.com">b.com
+                                <input type="checkbox" name="" id="" value="bba" checked> BBA
+                                <br><br>
+
+                                <p>
+                                    <input type="checkbox" id="declaration" name="declaration" value="declared">
+                                    <label for="declaration">I here by declare that the given above is true and correct
+                                        to the
+                                        best of my knowledge and belief.</label>
+                                </p>
+
+                                <button type="submit">Register</button>
+                                <button type="reset">Clear</button>
+
+
+
+
+
+                        </fieldset>
+                    </form>
+
+
+
+</body>
+
+</html>
